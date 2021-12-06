@@ -77,7 +77,6 @@ textbook. Clearly specify any assumptions you make and your rationale.
 STEP 2. (25%) Create database tables according to the relational schema in Step 1 and populate
 them with a reasonable number of tuples. Also include a series of ‘drop table’ queries that will
 drop all tables created. Submit the SQL commands as a TXT file.
-
 Any line that is not part of an SQL command should be commented out. In other words, you
 need to submit an SQL script. Please notice that although SQL is a standard, query syntax differs
 by DBMS vendors. Your script should run on the campus SQL Server without any errors.
